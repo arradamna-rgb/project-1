@@ -1,6 +1,4 @@
 # Nihongo go 
-The name of the Project.
-<img width="491" height="503" alt="Untitled-2026-11-16-1951" src="https://arradamna-rgb.github.io/project-1/" />
 
 # The link of the project
 <a href="https://arradamna-rgb.github.io/project-1/"><Nihongo go Test </a>
